@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress – A comida que vai até você</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>FoodExpress</h1>
+            <nav>
+                <a href="#restaurantes">Restaurantes</a>
+                <button id="btn-carrinho">Carrinho (0)</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Restaurantes em Destaque</h2>
+        <section id="restaurantes" class="grid-restaurantes">
+            <div class="restaurante-card" data-id="1">
+                <h3>Sabor Mineiro</h3>
+                <p class="categoria">Comida Brasileira</p>
+                <div class="cardapio">
+                    <h4>Cardápio:</h4>
+                    <div class="prato" data-nome="Feijoada Completa" data-preco="35.90">
+                        <span>Feijoada Completa</span>
+                        <span>R$ 35,90</span>
+                        <button class="add-carrinho">Adicionar</button>
+                    </div>
+                    <div class="prato" data-nome="Frango com Quiabo" data-preco="28.50">
+                        <span>Frango com Quiabo</span>
+                        <span>R$ 28,50</span>
+                        <button class="add-carrinho">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="restaurante-card" data-id="2">
+                <h3>Pizza Rápida</h3>
+                <p class="categoria">Pizzaria</p>
+                <div class="cardapio">
+                    <h4>Cardápio:</h4>
+                    <div class="prato" data-nome="Pizza Calabresa (G)" data-preco="55.00">
+                        <span>Pizza Calabresa (G)</span>
+                        <span>R$ 55,00</span>
+                        <button class="add-carrinho">Adicionar</button>
+                    </div>
+                    <div class="prato" data-nome="Esfiha de Queijo" data-preco="6.00">
+                        <span>Esfiha de Queijo</span>
+                        <span>R$ 6,00</span>
+                        <button class="add-carrinho">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 FoodExpress. A comida que vai até você.</p>
+    </footer>
+
+    <div id="modal-carrinho" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Seu Pedido</h2>
+            <ul id="lista-carrinho">
+                <li class="carrinho-vazio">Seu carrinho está vazio.</li>
+            </ul>
+            <div class="carrinho-rodape">
+                <p>Total: <span id="carrinho-total">R$ 0,00</span></p>
+                <button id="btn-checkout" disabled>Finalizar Pedido (Checkout)</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
